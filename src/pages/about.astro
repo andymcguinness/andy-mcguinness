@@ -2,14 +2,13 @@
 import BaseHead from "../components/BaseHead.astro";
 import Navigation from "../components/Navigation.astro";
 import Footer from "../components/Footer.astro";
-import Analytics from '@vercel/analytics/astro'
 import "../styles/global.css";
 ---
 
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title="About Andy | Andy McGuinness | IT Support Specialist" description="Learn more about Andy McGuinness: an IT support specialist based in NW Ohio, studying for the CompTIA A+ on top of 6+ years of hands-on technical troubleshooting." />
+		<BaseHead title="About Andy | Andy McGuinness | Full-Stack Engineer" description="Learn more about Andy McGuinness: a full-stack engineer in Toledo, OH with 6+ years of SQL Server and production data experience." />
 		<script is:inline>
 			// Prevent flash of wrong theme
 			(function() {
@@ -34,22 +33,22 @@ import "../styles/global.css";
 					</h1>
 					<div class="w-24 h-1 bg-[#8FC9E8] mb-12"></div>
 					<p class="text-2xl sm:text-3xl md:text-4xl font-light text-gray-600 dark:text-gray-400 leading-relaxed max-w-3xl">
-						IT specialist with support experience, living in NW Ohio.
+						Full-stack engineer living in Toledo, OH.
 					</p>
 				</div>
 
 				<!-- Content -->
 				<div class="space-y-8 text-lg text-gray-700 dark:text-gray-300 leading-relaxed">
 					<p>
-						Heya, I'm Andy! I'm pivoting into IT support, building on 6+ years of hands-on experience troubleshooting production systems and resolving technical incidents for hundreds of thousands of end users. I served as the front-line point of contact for technical issues, led root-cause investigations, and wrote the documentation and SOPs that helped non-technical teams understand what was going on. I'm now studying for my CompTIA A+ certification to formalize that troubleshooting experience into hardware, networking, and OS fundamentals.
+						Heya, I'm Andy! I'm a full-stack engineer who got here from the data side. I spent six years at AutoPoint, starting in technical operations, where I traced production failures to the code that caused them. From there I moved into engineering as a Software Engineer III, designing schemas, writing stored procedures, and tuning queries against SQL Server databases with millions of rows. One rewrite took a two-minute query down to thirty seconds.
 					</p>
 
 					<p>
-						I currently run <a href="https://codebyandy.com" target="_blank" rel="noopener noreferrer" class="font-medium text-black dark:text-white border-b-2 border-[#8FC9E8] hover:border-[#5FA8D3] transition-colors">Code by Andy</a>, my freelance practice, where I provide technical support and systems troubleshooting for startup clients, including database configuration. I hold a BS in Information Communication Technology from Florida State University.
+						Since 2024 I've run <a href="https://codebyandy.com" target="_blank" rel="noopener noreferrer" class="font-medium text-black dark:text-white border-b-2 border-[#8FC9E8] hover:border-[#5FA8D3] transition-colors">Code by Andy</a>, my freelance practice. I build across the stack in Next.js, React, Node.js, Python (FastAPI), and WordPress. I've turned AI-built prototypes into production apps, built streaming APIs, integrated Stripe payments, and set up CI/CD pipelines that deploy to AWS and GCP.
 					</p>
 
 					<p>
-						Outside of work, you'll find me playing Dungeons & Dragons or logging hours in World of Warcraft.
+						I hold a BS in Information Communication Technology from Florida State University and am working toward a BS in Data Science at Arizona State University. Outside of work, you'll find me playing Dungeons &amp; Dragons or logging hours in World of Warcraft.
 					</p>
 				</div>
 
@@ -89,6 +88,5 @@ import "../styles/global.css";
 		</main>
 
 		<Footer />
-		<Analytics />
 	</body>
 </html>

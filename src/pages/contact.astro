@@ -2,7 +2,6 @@
 import BaseHead from "../components/BaseHead.astro";
 import Navigation from "../components/Navigation.astro";
 import Footer from "../components/Footer.astro";
-import Analytics from '@vercel/analytics/astro'
 import "../styles/global.css";
 import { SITE_TITLE } from "../consts";
 ---
@@ -10,7 +9,7 @@ import { SITE_TITLE } from "../consts";
 <!doctype html>
 <html lang="en">
 	<head>
-		<BaseHead title=`Contact | ${SITE_TITLE}` description="Get in touch with Andy McGuinness for projects, info, or to just generally say hi." />
+		<BaseHead title=`Contact | ${SITE_TITLE}` description="Get in touch with Andy McGuinness about full-stack projects, engineering roles, or to just say hi." />
 		<script is:inline>
 			// Prevent flash of wrong theme
 			(function() {
@@ -35,7 +34,7 @@ import { SITE_TITLE } from "../consts";
 					</h1>
 					<div class="w-24 h-1 bg-[#8FC9E8] mb-12"></div>
 					<p class="text-xl sm:text-2xl font-light text-gray-600 dark:text-gray-400 leading-relaxed">
-						Have a project in mind or just want to chat? Fill out the form below and I'll get back to you as soon as possible.
+						Have a project in mind, a full-stack role to fill, or just want to chat? Fill out the form below and I'll get back to you as soon as possible.
 					</p>
 				</div>
 
@@ -155,7 +154,6 @@ import { SITE_TITLE } from "../consts";
 		</main>
 
 		<Footer />
-		<Analytics />
 
 		<script>
 			// Client-side form handling

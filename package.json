@@ -9,14 +9,15 @@
     "astro": "astro"
   },
   "dependencies": {
-    "@astrojs/mdx": "^4.3.11",
-    "@astrojs/rss": "^4.0.13",
-    "@astrojs/sitemap": "^3.6.0",
+    "@astrojs/mdx": "^8.1.6",
+    "@astrojs/rss": "^4.0.20",
+    "@astrojs/sitemap": "^3.7.7",
+    "@astrojs/vercel": "^12.0.0",
     "@tailwindcss/vite": "^4.1.17",
-    "@vercel/analytics": "^1.5.0",
-    "astro": "^5.15.9",
+    "@vercel/analytics": "^1.6.1",
+    "astro": "^7.4.14",
     "lucide-astro": "^0.554.0",
-    "sharp": "^0.34.3",
+    "sharp": "^0.35.6",
     "tailwindcss": "^4.1.17"
   }
 }

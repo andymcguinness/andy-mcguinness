@@ -6,7 +6,6 @@ import BaseHead from '../../components/BaseHead.astro';
 import Navigation from '../../components/Navigation.astro';
 import Footer from '../../components/Footer.astro';
 import FormattedDate from '../../components/FormattedDate.astro';
-import Analytics from '@vercel/analytics/astro'
 import { SITE_DESCRIPTION, SITE_TITLE } from '../../consts';
 import "../../styles/global.css";
 
@@ -29,7 +28,7 @@ const { page } = Astro.props;
 	<head>
 		<BaseHead
 			title={`Blog | ${SITE_TITLE}`}
-			description="Notes from Andy McGuinness on studying for the CompTIA A+ and the IT support path — what he's learning along the way."
+			description="Engineering notes from Andy McGuinness on full-stack development, SQL performance, and shipping production web apps."
 		/>
 		<script is:inline>
 			// Prevent flash of wrong theme
@@ -58,12 +57,11 @@ const { page } = Astro.props;
 
 				{page.data.length === 0 ? (
 					<p class="text-lg text-gray-600 dark:text-gray-400">
-						Nothing posted yet — check back soon for write-ups on the CompTIA A+ and the IT support journey.
+						Nothing posted yet — check back soon for engineering write-ups.
 					</p>
 				) : (
-				<!-- Timeline -->
 				<div class="relative">
-					<!-- Timeline line -->
+					<!-- Timeline + timeline line -->
 					<div class="absolute left-0 top-0 bottom-0 w-px bg-gray-200 dark:bg-gray-800"></div>
 
 					<!-- Posts -->
@@ -168,6 +166,5 @@ const { page } = Astro.props;
 		</main>
 
 		<Footer />
-		<Analytics />
 	</body>
 </html>

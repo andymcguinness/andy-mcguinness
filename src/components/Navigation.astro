@@ -34,16 +34,6 @@ const { currentPath = "/" } = Astro.props;
 					Resume
 				</a>
 				<a
-					href="/blog"
-					class={`text-sm font-medium border-b-2 pb-1 transition-colors ${
-						currentPath === '/blog'
-							? 'border-[#8FC9E8]'
-							: 'border-transparent hover:border-[#8FC9E8]'
-					}`}
-				>
-					Blog
-				</a>
-				<a
 					href="/contact"
 					class={`text-sm font-medium border-b-2 pb-1 transition-colors ${
 						currentPath === '/contact'
